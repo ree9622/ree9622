@@ -4,7 +4,7 @@ count:
   private: false
   orgs: false
 look:
-  style: dotmatrix
+  style: classic
   color: cyan
   animations: true
 cards:
