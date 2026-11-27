@@ -1,0 +1,14 @@
+user: ree9622
+show: [summary, languages, contributions, repos]
+count:
+  private: false
+  orgs: false
+look:
+  style: dotmatrix
+  color: cyan
+  animations: true
+cards:
+  summary:
+    ring: github
+  contributions:
+    open: false
