@@ -1,5 +1,5 @@
 user: ree9622
-show: [summary, languages, contributions, repos]
+show: [summary, languages, contributions, weekly]
 count:
   private: false
   orgs: false

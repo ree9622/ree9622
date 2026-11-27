@@ -56,7 +56,7 @@ jobs:
           path: ${{ runner.temp }}/cards
       - name: Publish cards branch
         run: |
-          for card in summary languages contributions repos; do
+          for card in summary languages contributions weekly; do
             for theme in light dark; do
               test -s "$RUNNER_TEMP/cards/$card-$theme.svg"
             done
